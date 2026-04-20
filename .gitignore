@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+venv/
+env/
+.venv/
+
+# Trained models (tracked via Git LFS or uploaded separately to S3)
+model/
+
+# Dataset images (large binary files)
+dataset/
+
+# Terraform state (contains sensitive infra details)
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/*.tfplan
+terraform/.terraform.tfstate.lock.info
+
+# IDE / OS artifacts
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+*.swp
+*.swo
+~$*
+
+# Sensitive credentials — NEVER commit
+.env
+*.pem
+*.key
+*_credentials.csv
+*_accessKeys.csv
+login-details.txt
+details.txt
+
+# Project notes / internal docs — not for public repo
+agents.md
+
+# Web application
+webapp/
+
+# Diagrams
+diagrams/
+
+# Presentation files
+generate_pptx.py
+presentation_script.txt
+presentation.pptx
+build_and_push (1).py
+
+# Terraform plan binary
+tfplan
+terraform.zip
+
+# Root-level duplicate scripts (not the one in scripts/)
+/build_and_push.py
+pr.txt
+methodology.txt
+Methodology.docx
+suggestions-by-professor.txt
+topic.txt
+
+# Terraform plan binary
+terraform/tfplan
+
+# PlantUML rendered output (PNGs are served from webapp/static/img/ instead)
+out/
+
+# ONNX external data file
+model/*.data
+
+AdminUser_accessKeys.csv
+AdminUser_credentials.csv
+agents.md
+details.txt
+login-details.txt
+Methodology.docx
+methodology.txt
+pr.txt
